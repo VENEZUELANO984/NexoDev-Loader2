@@ -1,6 +1,6 @@
 -- NexoDev Secure Loader
 local success, err = pcall(function()
-    loadstring(game:HttpGet("https://pastefy.app/xwsAw2WD/raw"))()
+    loadstring(game:HttpGet("https://pastefy.app/l0QeafYJ/raw"))()
 end)
 
 if not success then
